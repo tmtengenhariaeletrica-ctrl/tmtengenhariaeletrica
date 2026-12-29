@@ -1,0 +1,4 @@
+Componentes de terceiros usados no app TMT Projetos
+Pyodide 0.27.7 (pasta pyodide)  - MPL 2.0       - https://github.com/pyodide/pyodide
+jsQR 1.4.0 (jsqr.js)            - Apache 2.0    - https://github.com/cozmo/jsQR
+Lucide (icones.js)              - ISC           - https://lucide.dev
